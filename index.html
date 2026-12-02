@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DoorPro Garage Door Repair | 24/7 Local Service (Template)</title>
+<meta name="description" content="Free, responsive garage door repair landing page template built to generate phone calls. Designed by Muhammad Ali.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0E1E3D;--navy2:#1A3366;--orange:#F5871F;--ink:#1c2333;--muted:#5f6b7f;--bg:#f5f7fb}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  .top{background:var(--navy);color:#cfd9ee;font-size:13px}
+  .top .wrap{display:flex;justify-content:space-between;padding:9px 22px;flex-wrap:wrap;gap:8px}
+  .top b{color:#fff}
+  nav{background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.06);position:sticky;top:0;z-index:20}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{font-weight:800;font-size:22px;color:var(--navy)}.brand span{color:var(--orange)}
+  nav ul{display:flex;gap:26px;list-style:none;font-weight:500;font-size:15px}
+  nav ul a:hover{color:var(--orange)}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;font-weight:700;padding:13px 26px;border-radius:10px;transition:.2s;border:0;cursor:pointer;font-family:inherit;font-size:15px}
+  .btn:hover{background:#dd7310;transform:translateY(-2px)}
+  .btn.light{background:#fff;color:var(--navy)}
+  .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:80px 0}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:46px;align-items:center}
+  .badge{display:inline-block;background:rgba(245,135,31,.18);color:#ffb26b;border:1px solid rgba(245,135,31,.4);padding:6px 14px;border-radius:30px;font-size:13px;font-weight:600;margin-bottom:18px}
+  .hero h1{font-size:50px;line-height:1.1;font-weight:800;margin-bottom:18px}
+  .hero p{color:#c8d4ec;font-size:17px;margin-bottom:28px;max-width:560px}
+  .checks{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:26px;font-size:14px;color:#dbe4f5}
+  .checks span::before{content:"✓ ";color:var(--orange);font-weight:700}
+  .form{background:#fff;color:var(--ink);border-radius:18px;padding:30px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+  .form h3{font-size:22px;margin-bottom:4px}
+  .form small{color:var(--muted);display:block;margin-bottom:18px}
+  .form input,.form select{width:100%;padding:13px 14px;border:1px solid #dde3ee;border-radius:10px;margin-bottom:12px;font-family:inherit;font-size:15px}
+  .form .btn{width:100%;justify-content:center}
+  .strip{background:var(--orange);color:#fff}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding:26px 22px}
+  .strip strong{display:block;font-size:24px;font-weight:800}
+  .strip span{font-size:14px;opacity:.9}
+  section{padding:80px 0}
+  .eyebrow{color:var(--orange);font-weight:700;font-size:13px;letter-spacing:1.6px;text-transform:uppercase}
+  h2{font-size:36px;font-weight:800;color:var(--navy);margin:6px 0 12px;line-height:1.2}
+  .lead{color:var(--muted);max-width:640px;margin-bottom:42px}
+  .center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{background:#fff;border:1px solid #e8edf5;border-radius:16px;padding:28px;transition:.25s}
+  .svc:hover{border-color:var(--orange);transform:translateY(-4px);box-shadow:0 14px 30px rgba(14,30,61,.08)}
+  .svc .ic{width:52px;height:52px;border-radius:12px;background:#fff3e6;display:grid;place-items:center;font-size:26px;margin-bottom:16px}
+  .svc h3{font-size:19px;color:var(--navy);margin-bottom:6px}
+  .svc p{color:var(--muted);font-size:15px}
+  .bg{background:var(--bg)}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+  .step{background:#fff;border-radius:16px;padding:30px;position:relative;box-shadow:0 4px 18px rgba(14,30,61,.05)}
+  .step::before{counter-increment:s;content:counter(s);position:absolute;top:-18px;left:28px;width:40px;height:40px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;display:grid;place-items:center}
+  .step h3{color:var(--navy);margin:10px 0 6px;font-size:19px}
+  .step p{color:var(--muted);font-size:15px}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .rev{background:#fff;border:1px solid #e8edf5;border-radius:16px;padding:26px}
+  .stars{color:#f5b301;font-size:18px;margin-bottom:10px}
+  .rev p{color:var(--muted);font-size:15px;margin-bottom:14px}
+  .rev b{color:var(--navy);font-size:14px}
+  .note{font-size:12px;color:#97a1b3;margin-top:14px;text-align:center}
+  .faq{max-width:780px;margin:0 auto}
+  details{background:#fff;border-radius:12px;padding:18px 22px;margin-bottom:12px;box-shadow:0 2px 10px rgba(14,30,61,.05)}
+  summary{font-weight:600;color:var(--navy);cursor:pointer;list-style:none}
+  summary::after{content:"+";float:right;color:var(--orange);font-weight:800}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin-top:10px;font-size:15px}
+  .cta{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;text-align:center;border-radius:22px;padding:58px 24px}
+  .cta h2{color:#fff}.cta p{color:#c8d4ec;margin-bottom:26px}
+  footer{background:var(--navy);color:#9fb0cf;padding:30px 0;font-size:14px;text-align:center;margin-top:80px}
+  footer a{color:#fff}
+  .callbar{display:none}
+  @media(max-width:900px){
+    nav ul{display:none}
+    .hero .wrap,.grid3,.steps,.reviews{grid-template-columns:1fr}
+    .strip .wrap{grid-template-columns:1fr 1fr;gap:16px}
+    .hero h1{font-size:36px}
+    h2{font-size:28px}
+    .callbar{display:block;position:fixed;bottom:0;left:0;right:0;background:var(--orange);color:#fff;text-align:center;font-weight:800;padding:15px;z-index:30}
+    footer{padding-bottom:80px}
+  }
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <span>📍 Serving your city & nearby areas</span>
+  <span>🕒 Open 24/7 · Emergency service</span>
+  <span>📞 <b>(555) 123-4567</b></span>
+</div></div>
+
+<nav><div class="wrap">
+  <a href="#" class="brand">Door<span>Pro</span></a>
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="tel:5551234567" class="btn">📞 Call 24/7</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="badge">⚡ Same-day service · Open 24/7</span>
+    <h1>Garage Door Repair You Can Count On</h1>
+    <p>Broken spring? Opener not working? Door stuck? Call now and a local, licensed technician will be at your door fast, with upfront pricing and no surprises.</p>
+    <a href="tel:5551234567" class="btn">📞 Call (555) 123-4567</a>
+    <div class="checks">
+      <span>Licensed & insured</span><span>Upfront pricing</span><span>All major brands</span><span>Homes & businesses</span>
+    </div>
+  </div>
+  <form class="form" onsubmit="event.preventDefault();this.querySelector('button').textContent='✓ Thanks! We will call you shortly.'">
+    <h3>Request Service</h3>
+    <small>We usually call back within 10 minutes.</small>
+    <input type="text" placeholder="Your name" required>
+    <input type="tel" placeholder="Phone number" required>
+    <input type="text" placeholder="ZIP code" required>
+    <select required>
+      <option value="">What do you need?</option>
+      <option>Broken spring</option><option>Opener repair</option><option>Door off track</option><option>New door installation</option><option>Other</option>
+    </select>
+    <button class="btn" type="submit">Get My Free Quote</button>
+  </form>
+</div></header>
+
+<div class="strip"><div class="wrap">
+  <div><strong>24/7</strong><span>Emergency service</span></div>
+  <div><strong>60 min</strong><span>Average arrival</span></div>
+  <div><strong>All Brands</strong><span>Repaired & installed</span></div>
+  <div><strong>Upfront</strong><span>Clear, honest pricing</span></div>
+</div></div>
+
+<section id="services"><div class="wrap center">
+  <span class="eyebrow">Our Services</span>
+  <h2>Complete Garage Door Services</h2>
+  <p class="lead">From a snapped spring to a brand-new door, our technicians handle every make and model.</p>
+  <div class="grid3" style="text-align:left">
+    <div class="svc"><div class="ic">🔧</div><h3>Garage Door Repair</h3><p>Noisy, stuck or slow doors diagnosed and fixed, usually in a single visit.</p></div>
+    <div class="svc"><div class="ic">🌀</div><h3>Broken Spring Repair</h3><p>Torsion and extension springs replaced safely with high-cycle parts.</p></div>
+    <div class="svc"><div class="ic">📡</div><h3>Opener Repair & Install</h3><p>Chain, belt and smart Wi-Fi openers repaired or installed the same day.</p></div>
+    <div class="svc"><div class="ic">🏠</div><h3>New Door Installation</h3><p>Insulated, steel and modern glass doors that boost curb appeal.</p></div>
+    <div class="svc"><div class="ic">🛤️</div><h3>Off-Track Repair</h3><p>Doors realigned and tracks straightened or replaced safely.</p></div>
+    <div class="svc"><div class="ic">🚨</div><h3>24/7 Emergency</h3><p>Door stuck open or car trapped inside? We prioritize urgent calls.</p></div>
+  </div>
+</div></section>
+
+<section id="how" class="bg"><div class="wrap center">
+  <span class="eyebrow">How It Works</span>
+  <h2>One Call. Door Fixed.</h2>
+  <p class="lead">No waiting for callbacks or searching for days.</p>
+  <div class="steps" style="text-align:left">
+    <div class="step"><h3>Call or request online</h3><p>Tell us what's wrong with your garage door, any time, day or night.</p></div>
+    <div class="step"><h3>Technician arrives</h3><p>A local technician comes to your home or business with common parts on board.</p></div>
+    <div class="step"><h3>Fixed right, priced upfront</h3><p>You approve the price before work starts, then we get your door working again.</p></div>
+  </div>
+</div></section>
+
+<section id="reviews"><div class="wrap center">
+  <span class="eyebrow">Reviews</span>
+  <h2>What Customers Say</h2>
+  <p class="lead">Replace these sample reviews with your real Google or Facebook reviews.</p>
+  <div class="reviews" style="text-align:left">
+    <div class="rev"><div class="stars">★★★★★</div><p>Sample review: describe a fast, friendly repair here.</p><b>Customer Name, City</b></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>Sample review: mention upfront pricing and great service here.</p><b>Customer Name, City</b></div>
+    <div class="rev"><div class="stars">★★★★★</div><p>Sample review: highlight an emergency call handled at night.</p><b>Customer Name, City</b></div>
+  </div>
+  <p class="note">Template placeholders. Only publish genuine customer reviews.</p>
+</div></section>
+
+<section id="faq" class="bg"><div class="wrap">
+  <div class="center"><span class="eyebrow">FAQ</span><h2>Frequently Asked Questions</h2><p class="lead">Quick answers to common questions.</p></div>
+  <div class="faq">
+    <details><summary>Are you really open 24/7?</summary><p>Yes. We answer calls day and night, including weekends and holidays.</p></details>
+    <details><summary>How fast can a technician arrive?</summary><p>In most areas a technician can reach you the same day, often within an hour.</p></details>
+    <details><summary>Do you give the price before starting?</summary><p>Always. Your technician inspects the door and gives a clear quote. No work starts until you approve.</p></details>
+    <details><summary>Which brands do you service?</summary><p>All major brands, including LiftMaster, Chamberlain, Genie, Clopay, Amarr and more.</p></details>
+  </div>
+</div></section>
+
+<section style="padding-bottom:0"><div class="wrap">
+  <div class="cta">
+    <h2>Garage door trouble? We're open now.</h2>
+    <p>Call us and a local technician will be on the way.</p>
+    <a href="tel:5551234567" class="btn light">📞 Call (555) 123-4567</a>
+  </div>
+</div></section>
+
+<footer>
+  © 2026 DoorPro (demo brand) · Template designed by <a href="https://github.com/apromuhammadaliii">Muhammad Ali</a> · <a href="https://growkiya.com">Growkiya</a>
+</footer>
+
+<a href="tel:5551234567" class="callbar">📞 Tap to Call 24/7</a>
+
+</body>
+</html>
